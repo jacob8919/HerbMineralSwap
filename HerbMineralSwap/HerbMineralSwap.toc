@@ -1,0 +1,7 @@
+## Interface: 30300
+## Title: HerbMineralSwap
+## Notes: Alternates Find Herbs and Find Minerals automatically while you travel.
+## Version: 1.0.0
+## SavedVariables: HerbMineralSwapDB
+
+HerbMineralSwap.lua
